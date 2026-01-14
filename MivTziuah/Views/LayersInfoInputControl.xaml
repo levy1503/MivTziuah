@@ -1,0 +1,160 @@
+﻿<UserControl x:Class="MivTziuah.Views.LayersInfoInputControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVisConverter"/>
+    </UserControl.Resources>
+
+    <Grid Background="Transparent">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel MaxWidth="600" 
+                        HorizontalAlignment="Center" 
+                        VerticalAlignment="Top"
+                        Margin="0,40,0,40">
+
+                <!-- Title -->
+                <TextBlock Text="שכבות"
+                           Style="{StaticResource SectionTitleStyle}"/>
+
+                <!-- Product Type -->
+                <TextBlock Text="סוג המוצר *"
+                           Style="{StaticResource InputLabelStyle}"/>
+                <ComboBox ItemsSource="{Binding ProductTypes}"
+                          SelectedItem="{Binding SelectedProductType}"
+                          Style="{StaticResource InputComboBoxStyle}"
+                          Margin="0,0,0,20"/>
+
+                <!-- File Picker -->
+                <TextBlock Text="קובץ SHP *"
+                           Style="{StaticResource InputLabelStyle}"/>
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- File Path Display -->
+                    <Border Grid.Column="0" 
+                            Style="{StaticResource TextBoxBorderStyle}"
+                            Margin="0,0,10,0">
+                        <TextBlock Text="{Binding SelectedFilePath}"
+                                   Foreground="White"
+                                   FontSize="16"
+                                   VerticalAlignment="Center"
+                                   Padding="10"
+                                   TextTrimming="CharacterEllipsis"/>
+                    </Border>
+
+                    <!-- Browse Button -->
+                    <Button Grid.Column="1"
+                            Content="עיון..."
+                            Command="{Binding BrowseFileCommand}"
+                            Style="{StaticResource PrimaryButtonStyle}"
+                            Width="100"/>
+                </Grid>
+
+                <!-- Layer Checkboxes -->
+                <TextBlock Text="שכבות נדרשות *"
+                           Style="{StaticResource InputLabelStyle}"
+                           Margin="0,10,0,8"/>
+
+                <Border Background="#16213e"
+                        BorderBrush="#E94560"
+                        BorderThickness="2"
+                        CornerRadius="5"
+                        Padding="15"
+                        Margin="0,0,0,20">
+                    <ItemsControl ItemsSource="{Binding Layers}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Margin="0,4">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <!-- CheckBox -->
+                                    <CheckBox Grid.Column="0"
+                                              Content="{Binding Name}"
+                                              IsChecked="{Binding IsChecked}"
+                                              Style="{StaticResource CustomCheckBoxStyle}"/>
+
+                                    <!-- Remove Button (only for custom layers) -->
+                                    <Button Grid.Column="1"
+                                            Content="✕"
+                                            Command="{Binding DataContext.RemoveLayerCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                            CommandParameter="{Binding}"
+                                            Width="30"
+                                            Height="30"
+                                            Foreground="White"
+                                            BorderThickness="0"
+                                            FontSize="16"
+                                            FontWeight="Bold"
+                                            Cursor="Hand"
+                                            Margin="10,0,0,0"
+                                            ToolTip="הסר שכבה"
+                                            Visibility="{Binding IsCustom, Converter={StaticResource BoolToVisConverter}}">
+                                        <Button.Template>
+                                            <ControlTemplate TargetType="Button">
+                                                <Border Background="{TemplateBinding Background}"
+                                                        CornerRadius="4">
+                                                    <ContentPresenter HorizontalAlignment="Center"
+                                                                    VerticalAlignment="Center"/>
+                                                </Border>
+                                            </ControlTemplate>
+                                        </Button.Template>
+                                        <Button.Style>
+                                            <Style TargetType="Button">
+                                                <Setter Property="Background" Value="#C73851"/>
+                                                <Style.Triggers>
+                                                    <Trigger Property="IsMouseOver" Value="True">
+                                                        <Setter Property="Background" Value="#E94560"/>
+                                                    </Trigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </Button.Style>
+                                    </Button>
+                                </Grid>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </Border>
+
+                <!-- Add Additional Layer -->
+                <TextBlock Text="הוסף שכבה נוספת"
+                           Style="{StaticResource InputLabelStyle}"/>
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Text Input -->
+                    <Border Grid.Column="0" 
+                            Style="{StaticResource TextBoxBorderStyle}"
+                            Margin="0,0,10,0">
+                        <TextBox Text="{Binding AdditionalLayerText, UpdateSourceTrigger=PropertyChanged}"
+                                 Style="{StaticResource InputTextBoxStyle}"/>
+                    </Border>
+
+                    <!-- Add Button -->
+                    <Button Grid.Column="1"
+                            Content="הוסף"
+                            Command="{Binding AddLayerCommand}"
+                            Style="{StaticResource PrimaryButtonStyle}"
+                            Width="100"/>
+                </Grid>
+
+                <!-- Required Fields Note -->
+                <TextBlock Text="* שדות חובה"
+                           Style="{StaticResource RequiredFieldsNoteStyle}"/>
+
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

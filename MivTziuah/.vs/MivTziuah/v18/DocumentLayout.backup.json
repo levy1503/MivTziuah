@@ -1,0 +1,550 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Prog\\Apps\\MivTziuah\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\modelinfoinputcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\modelinfoinputcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\modelinfoinputcontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\modelinfoinputcontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\extranotesinputcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\extranotesinputcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\layersinfoinputcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\layersinfoinputcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\operationinfoinputcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\operationinfoinputcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\modelinfoinputcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\modelinfoinputcontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\extranotesinputcontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\extranotesinputcontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\addmodeldialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\addmodeldialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\titlescreenviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\titlescreenviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\addmodeldialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\addmodeldialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\models\\dekelmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:models\\dekelmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\liron\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\layersinfoinputcontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\layersinfoinputcontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\layersinfoinputcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\layersinfoinputcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\styles\\sharedstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:styles\\sharedstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\operationinfoinputcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\operationinfoinputcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\extranotesinputcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\extranotesinputcontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\mivtziuah.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:mivtziuah.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\operationinfoinputcontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\operationinfoinputcontrolviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\progresswidthconvertor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\progresswidthconvertor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\titlescreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\titlescreen.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\titlescreen.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\titlescreen.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\views\\titlescreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:views\\titlescreen.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|c:\\prog\\apps\\mivtziuah\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{951BB55F-9B97-48B1-B51E-A6AE3AA1867A}|MivTziuah.csproj|solutionrelative:viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 276,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OperationInfoInputControl.xaml.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\OperationInfoInputControl.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\OperationInfoInputControl.xaml.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\OperationInfoInputControl.xaml.cs",
+              "RelativeToolTip": "Views\\OperationInfoInputControl.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "ViewModels\\RelayCommand.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModelInfoInputControlViewModel.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\ModelInfoInputControlViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ModelInfoInputControlViewModel.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\ModelInfoInputControlViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ModelInfoInputControlViewModel.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ModelInfoInputControl.xaml.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\ModelInfoInputControl.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ModelInfoInputControl.xaml.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\ModelInfoInputControl.xaml.cs",
+              "RelativeToolTip": "Views\\ModelInfoInputControl.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LayersInfoInputControl.xaml.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\LayersInfoInputControl.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\LayersInfoInputControl.xaml.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\LayersInfoInputControl.xaml.cs",
+              "RelativeToolTip": "Views\\LayersInfoInputControl.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExtraNotesInputControl.xaml.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\ExtraNotesInputControl.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\ExtraNotesInputControl.xaml.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\ExtraNotesInputControl.xaml.cs",
+              "RelativeToolTip": "Views\\ExtraNotesInputControl.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ModelInfoInputControl.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\ModelInfoInputControl.xaml",
+              "RelativeDocumentMoniker": "Views\\ModelInfoInputControl.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\ModelInfoInputControl.xaml",
+              "RelativeToolTip": "Views\\ModelInfoInputControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:32:38.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAUwAkBAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExtraNotesInputControlViewModel.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\ExtraNotesInputControlViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ExtraNotesInputControlViewModel.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\ExtraNotesInputControlViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ExtraNotesInputControlViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddModelDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\AddModelDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\AddModelDialog.xaml.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\AddModelDialog.xaml.cs",
+              "RelativeToolTip": "Views\\AddModelDialog.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T16:15:00.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TitleScreenViewModel.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\TitleScreenViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\TitleScreenViewModel.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\TitleScreenViewModel.cs",
+              "RelativeToolTip": "ViewModels\\TitleScreenViewModel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Insiders\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAPYUAAAAAAAAAAAhwAQVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-01-14T17:28:04.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddModelDialog.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\AddModelDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\AddModelDialog.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\AddModelDialog.xaml",
+              "RelativeToolTip": "Views\\AddModelDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T16:14:42.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\liron\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\liron\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\liron\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\Users\\liron\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs [Read Only]",
+              "ViewState": "AgIAAKMBAAAAAAAAAAAAALQBAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T16:30:55.999Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:32:38.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DekelModel.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Models\\DekelModel.cs",
+              "RelativeDocumentMoniker": "Models\\DekelModel.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Models\\DekelModel.cs",
+              "RelativeToolTip": "Models\\DekelModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T16:13:59.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LayersInfoInputControlViewModel.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\LayersInfoInputControlViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\LayersInfoInputControlViewModel.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\LayersInfoInputControlViewModel.cs",
+              "RelativeToolTip": "ViewModels\\LayersInfoInputControlViewModel.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAcwIUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LayersInfoInputControl.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\LayersInfoInputControl.xaml",
+              "RelativeDocumentMoniker": "Views\\LayersInfoInputControl.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\LayersInfoInputControl.xaml",
+              "RelativeToolTip": "Views\\LayersInfoInputControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:32:38.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OperationInfoInputControl.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\OperationInfoInputControl.xaml",
+              "RelativeDocumentMoniker": "Views\\OperationInfoInputControl.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\OperationInfoInputControl.xaml",
+              "RelativeToolTip": "Views\\OperationInfoInputControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:32:38.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MivTziuah.csproj",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\MivTziuah.csproj",
+              "RelativeDocumentMoniker": "MivTziuah.csproj",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\MivTziuah.csproj",
+              "RelativeToolTip": "MivTziuah.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T08:58:56.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SharedStyles.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Styles\\SharedStyles.xaml",
+              "RelativeDocumentMoniker": "Styles\\SharedStyles.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Styles\\SharedStyles.xaml",
+              "RelativeToolTip": "Styles\\SharedStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T09:00:58.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:32:38.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OperationInfoInputControlViewModel.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\OperationInfoInputControlViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\OperationInfoInputControlViewModel.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\OperationInfoInputControlViewModel.cs",
+              "RelativeToolTip": "ViewModels\\OperationInfoInputControlViewModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ExtraNotesInputControl.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\ExtraNotesInputControl.xaml",
+              "RelativeDocumentMoniker": "Views\\ExtraNotesInputControl.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\ExtraNotesInputControl.xaml",
+              "RelativeToolTip": "Views\\ExtraNotesInputControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:32:38.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProgressWidthConvertor.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\ProgressWidthConvertor.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProgressWidthConvertor.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\ProgressWidthConvertor.cs",
+              "RelativeToolTip": "ViewModels\\ProgressWidthConvertor.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "ViewModels\\ViewModelBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TitleScreen.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\TitleScreen.xaml",
+              "RelativeDocumentMoniker": "Views\\TitleScreen.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\TitleScreen.xaml",
+              "RelativeToolTip": "Views\\TitleScreen.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:32:38.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TitleScreen.xaml.cs",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\TitleScreen.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\TitleScreen.xaml.cs",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\TitleScreen.xaml.cs",
+              "RelativeToolTip": "Views\\TitleScreen.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:32:38.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TitleScreen.xaml",
+              "DocumentMoniker": "C:\\Prog\\Apps\\MivTziuah\\Views\\TitleScreen.xaml",
+              "RelativeDocumentMoniker": "Views\\TitleScreen.xaml",
+              "ToolTip": "C:\\Prog\\Apps\\MivTziuah\\Views\\TitleScreen.xaml",
+              "RelativeToolTip": "Views\\TitleScreen.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-14T07:32:38.904Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
